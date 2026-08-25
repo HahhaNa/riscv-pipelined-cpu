@@ -1,0 +1,36 @@
+# Scala / sbt / Chisel
+target/
+project/target/
+project/project/
+.bloop/
+.bsp/
+.metals/
+test_run_dir/
+generated/
+top_entry/top_from_script.scala
+
+# C/C++ builds
+obj/
+build/
+*.o
+*.a
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model files and traces — regenerate with the export scripts
+*.onnx
+*.pt
+*.pth
+*.tflite
+log/
+data/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
