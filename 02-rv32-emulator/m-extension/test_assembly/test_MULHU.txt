@@ -1,0 +1,13 @@
+## RV32 Emulator Testing Assembly Code for MULHU function
+addi x1, x0, 10
+li x2, 0xFFFFFFFF
+li x3, 0x12345678
+li x4, 0x87654321
+addi x5, x0, 2
+mulhu x10, x1, x2
+mulhu x11, x2, x3
+mulhu x12, x3, x4
+mulhu x13, x2, x2
+mulhu x14, x0, x2
+mulhu x15, x2, x5
+hcf

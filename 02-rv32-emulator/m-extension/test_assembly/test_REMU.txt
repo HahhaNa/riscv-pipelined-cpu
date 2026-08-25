@@ -1,0 +1,17 @@
+## RV32 Emulator Testing Assembly Code for REMU function
+addi x1, x0, 10
+addi x2, x0, 3
+addi x3, x0, 0
+addi x4, x0, -5
+addi x5, x0, -3
+li x6, 0xFFFFFFFF
+li x7, 0x80000000
+remu x10, x1, x2
+remu x11, x4, x2
+remu x12, x1, x5
+remu x13, x6, x2
+remu x14, x6, x7
+remu x15, x7, x6
+remu x20, x1, x3
+remu x21, x6, x3
+hcf
